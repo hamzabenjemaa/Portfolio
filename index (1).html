@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f9fc">
+<title>Hamza Ben Jemaa — Portfolio</title>
+<meta name="description" content="Portfolio de Hamza Ben Jemaa, étudiant en Informatique de Gestion (E-Business) à l'ESSEC Tunis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14283f;--teal:#1aa79c;--teal-soft:#e2f5f3;--bg:#f7f9fc;--white:#fff;--ink:#172033;--muted:#64748b;--line:#e4e9f1;--shadow:0 18px 45px rgba(20,40,63,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:inherit}.container{width:min(1100px,calc(100% - 40px));margin:auto}
+.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;color:var(--navy);letter-spacing:-.3px}
+.mark{width:38px;height:38px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:14px;letter-spacing:.5px}
+.links{display:flex;align-items:center;gap:26px}.links a{text-decoration:none;font-size:14px;font-weight:600;color:#53627a}.links a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:12px;padding:13px 20px;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer;transition:.2s}
+.btn.primary{background:var(--navy);color:#fff;box-shadow:0 10px 22px rgba(20,40,63,.22)}.btn.primary:hover{transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}.btn.ghost:hover{border-color:var(--teal);color:var(--teal)}
+.btn.small{padding:10px 16px}
+.hero{padding:70px 0 60px;background:radial-gradient(circle at 85% 10%,#d9f3f0 0,transparent 30%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--teal-soft);color:#0f7f76;border-radius:30px;padding:7px 14px;font-size:12px;font-weight:700}
+.pill:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(26,167,156,.2)}
+h1{font-size:clamp(40px,6vw,66px);line-height:1.04;letter-spacing:-2.5px;color:var(--navy);margin:20px 0 16px}
+h1 em{font-style:normal;color:var(--teal)}
+.lead{color:#5c6b82;font-size:17px;max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 24px}
+.tags{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted)}.tags span{background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:30px}
+.portrait{position:relative;max-width:340px;margin-left:auto}
+.portrait .frame{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);border:8px solid #fff;background:#fff;transform:rotate(2deg)}
+.portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.badge{position:absolute;background:#fff;border-radius:14px;padding:11px 15px;box-shadow:var(--shadow);font-size:13px;font-weight:700;color:var(--navy)}
+.b1{top:26px;left:-34px}.b2{bottom:34px;right:-18px}
+.badge i{font-style:normal;color:var(--teal);margin-right:6px}
+section{padding:78px 0}.white{background:#fff}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:2px;color:var(--teal);text-transform:uppercase}
+h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-1.2px;color:var(--navy);margin:10px 0 28px;line-height:1.15}
+.about{display:grid;grid-template-columns:1.3fr .7fr;gap:40px}
+.about p{color:#52627a;font-size:16px;margin:0 0 14px}
+.stats{display:grid;gap:14px}.stat{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.stat b{display:block;font-size:30px;color:var(--navy);letter-spacing:-1px}.stat span{font-size:13px;color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.white .card{background:var(--bg)}
+.ico{width:46px;height:46px;border-radius:14px;background:var(--teal-soft);color:#0f7f76;display:grid;place-items:center;font-size:21px;margin-bottom:14px}
+.card h3{margin:0 0 12px;font-size:18px;color:var(--navy)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#fff;border:1px solid var(--line);padding:5px 12px;border-radius:30px;font-size:12.5px;font-weight:600;color:#3a4a63}
+.card .chip{background:var(--bg)}.white .card .chip{background:#fff}
+.timeline{position:relative;padding-left:30px;border-left:2px solid var(--line);display:grid;gap:26px}
+.tl{position:relative}.tl:before{content:"";position:absolute;left:-39px;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid var(--teal)}
+.date{font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--teal)}
+.tl h3{margin:4px 0 2px;font-size:19px;color:var(--navy)}.tl .org{color:var(--muted);font-size:14px;margin-bottom:8px}
+.tl ul{margin:0;padding-left:18px;color:#52627a;font-size:15px}
+.proj{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+.proj-visual{background:linear-gradient(135deg,#14283f,#1b4a5e 60%,#1aa79c);color:#fff;padding:36px;display:flex;flex-direction:column;justify-content:center;gap:14px;min-height:300px}
+.proj-visual .big{font-size:42px;font-weight:800;letter-spacing:-1.5px}.proj-visual small{opacity:.8;font-size:13px;letter-spacing:1.5px;font-weight:700}
+.proj-visual .mini{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:12px 14px;font-size:13px}
+.proj-body{padding:34px}.proj-body .kind{font-size:12px;font-weight:800;letter-spacing:1.6px;color:var(--teal);text-transform:uppercase}
+.proj-body h3{font-size:26px;margin:8px 0 10px;color:var(--navy);letter-spacing:-.5px}.proj-body p{color:#52627a;margin:0 0 14px;font-size:15px}
+.proj-body ul{color:#52627a;font-size:14.5px;padding-left:18px;margin:0 0 18px}
+.lang{display:grid;gap:14px}.lang div{display:flex;justify-content:space-between;font-size:14px;font-weight:600;color:var(--navy);margin-bottom:6px}
+.bar{height:8px;background:var(--line);border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--teal);border-radius:10px}
+.contact{background:var(--navy);color:#fff;border-radius:28px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.contact h2{color:#fff;margin:8px 0 10px}.contact p{color:#b9c6d8;margin:0}.contact .eyebrow{color:#6fe0d6}
+.clist{display:grid;gap:12px}.clist a,.clist div{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:14px 16px;border-radius:14px;text-decoration:none;font-size:15px;word-break:break-all}
+.clist a:hover{background:rgba(255,255,255,.14)}
+footer{padding:28px 0 40px;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:860px){.hero-grid,.about,.proj,.contact{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}.portrait{margin:10px auto 0}.links a:not(.btn){display:none}.b1{left:-8px}.b2{right:-4px}.contact{padding:30px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="container navin">
+<a class="brand" href="#accueil"><span class="mark">HB</span><span>Hamza Ben Jemaa</span></a>
+<nav class="links"><a href="#apropos">À propos</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#projets">Projets</a><a class="btn primary small" href="#contact">Me contacter ↗</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="accueil"><div class="container hero-grid">
+<div>
+<span class="pill">Étudiant en Informatique de Gestion · E-Business</span>
+<h1>Bonjour, je suis <em>Hamza</em> Ben Jemaa.</h1>
+<p class="lead">Étudiant à l'ESSEC Tunis, passionné par le développement web, l'intelligence artificielle, l'automatisation et le marketing digital. Je transforme des idées en projets utiles.</p>
+<div class="cta"><a class="btn primary" href="#projets">Découvrir mon projet ↘</a><a class="btn ghost" href="CV_Hamza_Ben_Jemaa.pdf" download>Télécharger mon CV ↓</a></div>
+<div class="tags"><span>📍 Tunis, Tunisie</span><span>🎓 ESSEC Tunis</span><span>✅ Ouvert aux opportunités</span></div>
+</div>
+<div class="portrait"><div class="frame"><img src="photo.jpg" alt="Portrait de Hamza Ben Jemaa"></div>
+<div class="badge b1"><i>⌘</i>Développement</div><div class="badge b2"><i>✦</i>Curiosité</div></div>
+</div></section>
+
+<section id="apropos" class="white"><div class="container about reveal">
+<div><div class="eyebrow">01 — À propos</div><h2>Curieux par nature. Motivé par les défis.</h2>
+<p>Je suis en deuxième année d'Informatique de Gestion, parcours E-Business, à l'ESSEC Tunis. Je m'intéresse au développement web, à l'intelligence artificielle, à l'automatisation et au marketing digital.</p>
+<p>Mon objectif : développer mes compétences techniques et créatives dans un environnement professionnel, et mettre la technologie au service de besoins réels.</p></div>
+<div class="stats"><div class="stat"><b>2e année</b><span>Informatique de Gestion, E-Business</span></div><div class="stat"><b>2026–2027</b><span>Année universitaire en cours</span></div><div class="stat"><b>4</b><span>formations thématiques (Club MMT)</span></div></div>
+</div></section>
+
+<section id="competences"><div class="container reveal">
+<div class="eyebrow">02 — Compétences</div><h2>Ce que je sais faire.</h2>
+<div class="grid3">
+<article class="card"><div class="ico">⌨</div><h3>Développement</h3><div class="chips"><span class="chip">C</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">HTML</span><span class="chip">CSS</span></div></article>
+<article class="card"><div class="ico">▦</div><h3>Données et design</h3><div class="chips"><span class="chip">SQL</span><span class="chip">Bases de données</span><span class="chip">Adobe Photoshop</span><span class="chip">Figma</span></div></article>
+<article class="card"><div class="ico">✳</div><h3>Qualités personnelles</h3><div class="chips"><span class="chip">Communication</span><span class="chip">Travail en équipe</span><span class="chip">Sens du client</span></div></article>
+</div></div></section>
+
+<section id="parcours" class="white"><div class="container reveal">
+<div class="eyebrow">03 — Parcours</div><h2>Formation et expérience.</h2>
+<div class="timeline">
+<div class="tl"><div class="date">2026 – 2027</div><h3>2ème année, Informatique de Gestion (E-Business)</h3><div class="org">ESSEC Tunis</div></div>
+<div class="tl"><div class="date">2025 – 2026</div><h3>1ère année, Informatique de Gestion</h3><div class="org">École Supérieure de Commerce de Sfax (ESCS)</div></div>
+<div class="tl"><div class="date">2024 – 2025</div><h3>Baccalauréat en informatique</h3><div class="org">Lycée Mohamed El-Arbi Chammari, El Ouardia, Tunis</div></div>
+<div class="tl"><div class="date">Expérience pratique</div><h3>Participation à la gestion d'un commerce familial</h3><div class="org">Tunis</div><ul><li>Participation aux activités quotidiennes du magasin aux côtés de mon père.</li><li>Accueil, écoute et accompagnement des clients.</li><li>Participation aux opérations d'achat et de vente et au suivi des besoins du commerce.</li></ul></div>
+<div class="tl"><div class="date">Formations complémentaires</div><h3>Club MMT — MetaMindTechnology</h3><div class="org">4 formations thématiques</div><ul><li>Intelligence artificielle : histoire, évolution, principes et fonctionnement.</li><li>Automatisation avec n8n : workflows et automatisation des tâches.</li><li>Marketing digital : notions et pratiques du marketing numérique.</li><li>Entrepreneuriat : esprit entrepreneurial et création de projets.</li></ul></div>
+</div></div></section>
+
+<section id="projets"><div class="container reveal">
+<div class="eyebrow">04 — Réalisations</div><h2>Mon projet d'innovation.</h2>
+<article class="proj">
+<div class="proj-visual"><small>PROJET ACADÉMIQUE · MARKETING DIGITAL & IA</small><div class="big">Winou.tn</div><div class="mini">🧭 « Retrouvons ce qui compte »</div><div class="mini">📍 Recherche par région · 🔑 objets perdus et trouvés</div></div>
+<div class="proj-body"><div class="kind">Application intelligente</div><h3>Winou.tn : objets perdus et trouvés</h3>
+<p>Une plateforme citoyenne qui aide les Tunisiens à retrouver un objet perdu ou à signaler un objet trouvé, avec une recherche intelligente qui rapproche les annonces similaires.</p>
+<ul><li>Publication d'annonces en 2 minutes</li><li>Recherche par mot-clé, catégorie et région</li><li>Suggestion de correspondances avec score de similarité</li></ul>
+<div class="chips" style="margin-bottom:20px"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">RAG + agent IA (conception)</span></div>
+<a class="btn primary" href="https://hamzabenjemaa.github.io/winou-tn/" target="_blank" rel="noopener">Ouvrir Winou.tn ↗</a></div>
+</article></div></section>
+
+<section class="white"><div class="container reveal">
+<div class="eyebrow">05 — Langues</div><h2>Langues parlées.</h2>
+<div class="grid3">
+<div class="card"><div class="lang"><div><span>Arabe</span><span>Langue maternelle</span></div><div class="bar"><i style="width:100%"></i></div></div></div>
+<div class="card"><div class="lang"><div><span>Français</span><span>Niveau moyen</span></div><div class="bar"><i style="width:60%"></i></div></div></div>
+<div class="card"><div class="lang"><div><span>Anglais</span><span>Niveau moyen</span></div><div class="bar"><i style="width:60%"></i></div></div></div>
+</div></div></section>
+
+<section id="contact"><div class="container reveal"><div class="contact">
+<div><div class="eyebrow">06 — Contact</div><h2>Travaillons ensemble.</h2><p>Un projet, un stage, une question ? Écrivez-moi, je réponds avec plaisir.</p></div>
+<div class="clist"><a href="mailto:hamzabenjemaaaaa@gmail.com">✉ hamzabenjemaaaaa@gmail.com</a><div>📍 Tunis, Tunisie</div><div>💼 LinkedIn : hamza ben jemaa</div></div>
+</div></div></section>
+</main>
+
+<footer><div class="container foot"><span>© 2026 Hamza Ben Jemaa · ESSEC Tunis · E-Business</span><a href="#accueil">Retour en haut ↑</a></div></footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
